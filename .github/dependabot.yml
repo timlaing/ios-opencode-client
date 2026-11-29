@@ -4,6 +4,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      codeql-actions:
+        patterns: ["github/codeql-action/*"]
     labels: [dependencies, "component: ci"]
   - package-ecosystem: npm
     directory: /plugins/opencode-push-relay
