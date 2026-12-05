@@ -11,7 +11,7 @@ let package = Package(
     ],
     dependencies: [
         // I9: pin exact resolved dependencies (docs/implementation-defaults.md).
-        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.0"),
+        .package(url: "https://github.com/groue/GRDB.swift.git", exact: "7.12.1"),
     ],
     targets: [
         .target(name: "OpenCodeTransport"),
